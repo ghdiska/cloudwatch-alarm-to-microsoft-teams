@@ -11,7 +11,7 @@ Resources:
     Type: 'AWS::Serverless::Function'
     Properties:
       Handler: 'src/handler.processEvent'
-      Runtime: 'nodejs20.x'
+      Runtime: 'nodejs22.x'
       MemorySize: 512
       Timeout: 30
       Environment:
