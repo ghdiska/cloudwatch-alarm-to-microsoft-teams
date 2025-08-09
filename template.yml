@@ -10,8 +10,8 @@ Resources:
   ForwardAlarmFunction:
     Type: 'AWS::Serverless::Function'
     Properties:
-      Handler: 'handler.processEvent'
-      Runtime: 'nodejs12.x'
+      Handler: 'src/handler.processEvent'
+      Runtime: 'nodejs18.x'
       MemorySize: 512
       Timeout: 30
       Environment:
